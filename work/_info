@@ -10,47 +10,48 @@ z2
 cModel Technology
 dC:/intelFPGA/20.1
 vtestbench
-!s110 1775789976
+Z0 !s110 1776306589
 !i10b 1
-!s100 JL11c=[@hSkOzmMFU`?9Q1
-Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
-Im_PC<VZU:C;[COZjOWmL10
-Z1 VDg1SIo80bB@j0V0VzS_@n1
-dC:/FPGA_demo/demo1_xor
-w1775789623
-8C:/FPGA_demo/demo1_xor/testbench.v
-FC:/FPGA_demo/demo1_xor/testbench.v
-!i122 2
-L0 2 27
-Z2 OV;L;2020.1;71
+!s100 V[4O:?<NC3_YHSkabU@400
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IdcEWo[817QL5bOna17C7N3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 d//Mac/Home/Downloads/demo1_XOR
+w1776306423
+8//Mac/Home/Downloads/demo1_XOR/testbench.v
+F//Mac/Home/Downloads/demo1_XOR/testbench.v
+!i122 15
+L0 2 25
+Z4 OV;L;2020.1;71
 r1
 !s85 0
 31
-!s108 1775789976.000000
-!s107 C:/FPGA_demo/demo1_xor/testbench.v|
-!s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_demo/demo1_xor/testbench.v|
+Z5 !s108 1776306589.000000
+!s107 //Mac/Home/Downloads/demo1_XOR/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|//Mac/Home/Downloads/demo1_XOR/testbench.v|
 !i113 1
-o-work work
-Z3 tCvgOpt 0
+Z6 o-work work
+Z7 tCvgOpt 0
 vxor_gate
-!s110 1776148868
-!i10b 1
-!s100 cU?iN?i:_QOifDH`]=F411
 R0
-IBK9ed]B>?e1G]z^TRZoon2
+!i10b 1
+!s100 OcC>z_A@8noAJ@YI`Vof02
 R1
-d//Mac/Home/Downloads/demo1-XOR
-w1776135192
-8xor_gate.v
-Fxor_gate.v
-!i122 5
-L0 13 17
+I^2XHk5kQY@5ML]jBgc>zU1
 R2
+R3
+w1776304797
+8//Mac/Home/Downloads/demo1_XOR/xor_gate.v
+F//Mac/Home/Downloads/demo1_XOR/xor_gate.v
+!i122 14
+L0 13 11
+R4
 r1
 !s85 0
 31
-!s108 1776148868.000000
-!s107 xor_gate.v|
-!s90 -reportprogress|300|xor_gate.v|
+R5
+!s107 //Mac/Home/Downloads/demo1_XOR/xor_gate.v|
+!s90 -reportprogress|300|-work|work|-stats=none|//Mac/Home/Downloads/demo1_XOR/xor_gate.v|
 !i113 1
-R3
+R6
+R7
